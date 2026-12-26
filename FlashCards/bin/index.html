@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Flashcards</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Flashcards</h1>
+
+    <p id="message"></p>
+
+    <div id="home-page">
+        <h2>Add a card</h2>
+        <form id="create-card-form">
+            <label>Question: <input id="add-card-question" name="question"></label>
+            <label>Answer: <input id="add-card-answer" name="answer"></label>
+            <button id="create-card-button" type="submit">Add card</button>
+        </form>
+
+        <h2>Cards</h2>
+        <div id="cards"></div>
+
+        <h2>Go Through Cards</h2>
+        <button id="practice-button" type="button">Start</button>
+    </div>
+
+    <div id="practice-page" hidden>
+        <button id="card-question-back-btn">Back to home page</button>
+
+        <h2>Question: <span id="Card-question"></span></h2>
+        <h2>Answer: <span id="Card-answer"></span></h2>
+
+        <button id="reveal-answer-button" type="button">Reveal Answer</button>
+        <button id="next-button" type="button">Next</button>
+    </div>
+
+    <script src="/index.js"></script>
+</body>
+</html>
